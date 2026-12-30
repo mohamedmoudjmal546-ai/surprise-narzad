@@ -1,0 +1,1 @@
+Site surprise pour Narzad. Ouvrir index.html pour tester. Pour publier, téléverser le contenu de ce dossier sur GitHub Pages. La musique démarre après le clic sur OUVRIR TA SURPRISE ♡, car les navigateurs bloquent généralement la lecture automatique avant interaction.
